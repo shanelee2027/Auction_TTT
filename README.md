@@ -68,25 +68,6 @@ Nobody ever needs to auction such a square with best play, so these cases
 never change a position's threshold. They only matter for the per-square
 numbers and the bids.
 
-## Why there are no mixed strategies
-
-Bids are sealed, so you might expect players to need random (mixed)
-strategies. They never do, for the same reason as in the whole-dollar
-version: every position is a forced win, a forced draw or a forced loss,
-reached with single fixed bids.
-
-Here it shows up as **one threshold per goal**. For each position, above T X
-has a bid that forces the goal whatever O bids, and below T O has a bid that
-stops X whatever X bids. There is no range of money where neither player can
-force the result. `check()` confirms this at every position: O's thresholds
-come from X's by swapping the players, and X's share needed to avoid losing is
-always exactly 1 minus O's share needed to force a win.
-
-The tie rule matters here. If ties were broken by a coin flip instead, the
-squares X would rather lose would have a range of money where neither player
-can force the outcome and the coin decides. Giving ties to the picker removes
-that, and changes no position's threshold.
-
 ## Results
 
 With equal money the game is a **draw**, whoever picks first. Against O's
